@@ -113,6 +113,9 @@ Potential extensions include:
 AI & Autonomous System Software Lead, **EducationSha Tech Solutions**, Chennai, India  
 Ph.D. in Computer Science & Engineering
   
+AI & Autonomous System Software Lead, **EducationSha Tech Solutions**, Chennai, India  
+Ph.D. in Computer Science & Engineering
+  
 AI Researcher & Engineer | Machine Learning | Computer Vision | Edge AI | Trustworthy AI
 
 GitHub: https://github.com/educationsha
